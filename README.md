@@ -8,15 +8,9 @@
 
 ## 运行效果截图
 
-> 截图整理中，后续补充至 `images/` 目录后即可直接展示。
-
-| 主页面 | 选关页面 |
-| :---: | :---: |
-| ![主页面](images/home.png) | ![选关页面](images/level-select.png) |
-
-| 涂色与原画配色 | 导出与滤镜效果 |
-| :---: | :---: |
-| ![涂色与原画配色](images/coloring.png) | ![导出与滤镜效果](images/export-filter.png) |
+| 主页面 | 选关页面 | 涂色与原画配色 | 导出与滤镜效果 |
+| :---: | :---: | :---: | :---: |
+| <img src="images/home.png" alt="主页面" width="260" /> | <img src="images/level-select.jpg" alt="选关页面" width="260" /> | <img src="images/coloring.png" alt="涂色与原画配色" width="260" /> | <img src="images/export-filter.jpg" alt="导出与滤镜效果" width="260" /> |
 
 ---
 
