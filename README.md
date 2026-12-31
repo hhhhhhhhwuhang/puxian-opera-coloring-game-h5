@@ -2,7 +2,7 @@
 
 基于 Unity 2022.3 WebGL 构建的传统 **莆仙戏脸谱涂色** 网页端体验，支持手机浏览器、平板（含 iPadOS）与电脑浏览器直接游玩。
 
-**在线试玩**：https://hhhhhhhhwuhang.github.io/hmcl/
+**在线试玩**：[https://hhhhhhhhwuhang.github.io/hmcl/](https://hhhhhhhhwuhang.github.io/puxian-opera-coloring-game-h5/)
 
 ---
 
