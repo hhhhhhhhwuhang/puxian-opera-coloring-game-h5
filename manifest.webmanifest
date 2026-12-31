@@ -1,0 +1,14 @@
+{
+  "name": "莆仙戏脸谱涂色",
+  "short_name": "莆仙戏脸谱涂色",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "background_color": "#f4f1e9",
+  "theme_color": "#f4f1e9",
+  "description": "莆仙戏脸谱涂色 H5",
+  "icons": [{
+    "src": "TemplateData/favicon.ico",
+    "sizes": "64x64 32x32 24x24 16x16",
+    "type": "image/x-icon"
+  }]
+}
